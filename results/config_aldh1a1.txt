@@ -1,0 +1,9 @@
+receptor = 7UM9_clean.pdbqt
+center_x = 36.731
+center_y = -16.885
+center_z = 14.923
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 8
+num_modes = 9

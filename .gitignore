@@ -1,0 +1,8 @@
+coconut_library/
+docking_results/
+*_ligands*.pdbqt
+*.pdb
+*.pdbqt
+*.pyc
+__pycache__/
+.DS_Store

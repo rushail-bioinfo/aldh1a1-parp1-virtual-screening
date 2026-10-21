@@ -1,0 +1,10 @@
+name: cadd_screening
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - rdkit
+  - biopython
+  - matplotlib
+  - openbabel

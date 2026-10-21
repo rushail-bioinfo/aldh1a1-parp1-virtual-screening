@@ -1,0 +1,9 @@
+receptor = 7KK3_clean.pdbqt
+center_x = -38.590
+center_y = 6.222
+center_z = -7.774
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 8
+num_modes = 9
